@@ -1,0 +1,76 @@
+# =============================================================================
+# meghalaya_tree_dl — .gitignore
+# =============================================================================
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Environments ───────────────────────────────────────────────────────────
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# ── Raw and processed data (exclude binaries, keep directory placeholder) ──
+data/hyperspectral/
+data/lidar/
+data/processed/*.h5
+data/processed/*.hdf5
+data/processed/*.npy
+data/processed/*.npz
+data/processed/*.csv
+data/processed/*.json
+!data/processed/.gitkeep
+*.las
+*.laz
+*.tif
+*.tiff
+*.img
+*.hdr
+*.raw
+
+# ── Model artefacts (exclude weights/exports, keep directory placeholder) ──
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.onnx
+!checkpoints/.gitkeep
+
+# ── Logs (exclude log files, keep directory placeholder) ───────────────────
+logs/*.json
+logs/*.log
+logs/*.csv
+!logs/.gitkeep
+wandb/
+
+# ── IDE ────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── OS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Type checking cache ────────────────────────────────────────────────────
+.mypy_cache/
+.ruff_cache/
+
+# ── Test coverage ──────────────────────────────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/

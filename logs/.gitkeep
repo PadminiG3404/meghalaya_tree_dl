@@ -1,0 +1,2 @@
+# Training logs (CSV, tensorboard events, W&B sync cache).
+# Excluded from version control via .gitignore.
